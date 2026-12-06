@@ -1,0 +1,23 @@
+{
+  "name": "Dental Clinic, Dubai Marina",
+  "currency": "AED",
+  "hours": {"open": "09:00", "close": "18:00", "closed_days": ["Sunday"], "slot_minutes": 30, "chairs": 2},
+  "treatments": {
+    "check-up": {"duration_min": 30, "price": 250, "aliases": ["checkup", "exam", "examination", "routine visit", "consultation"]},
+    "teeth cleaning": {"duration_min": 45, "price": 350, "aliases": ["cleaning", "scale and polish", "hygiene", "hygienist"]},
+    "teeth whitening": {"duration_min": 60, "price": 1200, "aliases": ["whitening", "bleaching"]},
+    "filling": {"duration_min": 45, "price": 500, "aliases": ["cavity", "cavities", "tooth filling"]},
+    "emergency visit": {"duration_min": 30, "price": 400, "aliases": ["emergency", "toothache", "tooth pain", "urgent", "broken tooth"]}
+  },
+  "info": {
+    "hours": "We are open Monday to Saturday, 9 AM to 6 PM, and closed on Sundays.",
+    "location": "We are on the ground floor of Marina Plaza in Dubai Marina, next to the tram stop.",
+    "first_visit": "Please arrive 10 minutes early and bring your Emirates ID or passport, and your insurance card if you have one.",
+    "insurance": "We work with most major UAE insurers, but coverage depends on your plan, so we can't confirm it by phone. Please bring your insurance card and our front desk will check it when you arrive.",
+    "payment": "Payment is taken at the clinic after your visit, by card or cash.",
+    "parking": "Patients get two hours of free parking in the Marina Plaza basement. Please bring your ticket to the front desk for validation.",
+    "metro": "The nearest stop is DMCC Metro station on the Red Line, a 7 minute walk. The Dubai Marina tram stop is 3 minutes away.",
+    "cancellation": "Please cancel or change your appointment at least 24 hours ahead. Late cancellations may be charged 100 AED.",
+    "emergency": "We keep same-day emergency slots during opening hours. For heavy bleeding, swelling that affects breathing or swallowing, or a serious injury, call 998 or go to the nearest emergency department."
+  }
+}
