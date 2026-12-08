@@ -1,4 +1,4 @@
-# dental-clinic-voice-agent
+# Dental-clinic-voice-agent
 Dental Clinic: a bilingual voice receptionist on the Gemini Live API
 A real-time voice agent that answers the phone for a fictional Dubai dental clinic, in English or Arabic. "Layla" checks appointment availability, books and cancels visits, answers clinic questions and hands off to a human when she can't help, all by voice, with natural barge-in.
 
