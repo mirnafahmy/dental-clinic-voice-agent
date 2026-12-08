@@ -1,8 +1,8 @@
-# Dental-clinic-voice-agent
+# Dental Clinic Voice Agent
 Dental Clinic: a bilingual voice receptionist on the Gemini Live API
 A real-time voice agent that answers the phone for a fictional Dubai dental clinic, in English or Arabic. "Layla" checks appointment availability, books and cancels visits, answers clinic questions and hands off to a human when she can't help, all by voice, with natural barge-in.
 
-Built with Python, FastAPI, WebSockets and the google-genai SDK (gemini-3.8-live). The browser UI shows the live conversation, every tool call as it runs, and the appointments that result.
+Built with Python, FastAPI, WebSockets, and the Google GenAI SDK (gemini-3.8-live). The browser UI shows the live conversation, every tool call as it runs, and the appointments that result.
 
 Features
 Live voice conversation. Mic audio streams to Gemini and the agent's voice streams back over a single WebSocket.
@@ -30,7 +30,7 @@ The whole Live API loop lives in app/agent.py. It does four things:
 
 Opens client.aio.live.connect(...) with build_live_config(...), which sets the voice, persona, transcription, voice activity detection and tools.
 Forwards bridge.inputs() (mic audio or typed text) into session.send_realtime_input(**item).
-Loops over session.receive() and, for each message, plays the audio, flushes playback on interrupted, and forwards transcripts to the browser. receive() ends after every turn, which is why it sits inside while True.
+Loops over session.receive() and, for each message, plays the audio, flushes playback on interruption, and forwards transcripts to the browser. receive() ends after every turn, which is why it sits inside while True.
 Answers each tool_call with session.send_tool_response(...), run as a separate task so audio keeps flowing while the tool executes.
 Sending and receiving run concurrently in an asyncio.TaskGroup, so a failure in either one tears the session down cleanly.
 
